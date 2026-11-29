@@ -1,0 +1,2102 @@
+{
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|0|6881672392630724557": {
+    "avg_loss_per_round": 20.81190744346446,
+    "avg_regret_per_round": 20.51772575153739,
+    "mse": 1.11743474854748
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|1|8533755670328729030": {
+    "avg_loss_per_round": 24.02125667812794,
+    "avg_regret_per_round": 23.727192484885844,
+    "mse": 1.5991189226077969
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|2|1461511770359476127": {
+    "avg_loss_per_round": 18.06802921624244,
+    "avg_regret_per_round": 17.774100476090208,
+    "mse": 0.9094082215775156
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|3|5522655718586854428": {
+    "avg_loss_per_round": 20.56785348699456,
+    "avg_regret_per_round": 20.27390343573189,
+    "mse": 1.0595185807027225
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|4|8073797385311305574": {
+    "avg_loss_per_round": 51.00543479533938,
+    "avg_regret_per_round": 50.710740122437514,
+    "mse": 4.147876322679317
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|5|488471596214089169": {
+    "avg_loss_per_round": 14.160628745924875,
+    "avg_regret_per_round": 13.86673735856553,
+    "mse": 0.30938231777539016
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|6|7557100221106455524": {
+    "avg_loss_per_round": 25.330760999960987,
+    "avg_regret_per_round": 25.036269018224367,
+    "mse": 1.6956902009323953
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|7|2935630055573125598": {
+    "avg_loss_per_round": 27.600025728232943,
+    "avg_regret_per_round": 27.30534131687016,
+    "mse": 2.2257662597210692
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|8|7919525152232480150": {
+    "avg_loss_per_round": 22.06011287322809,
+    "avg_regret_per_round": 21.76564803825705,
+    "mse": 1.1557874941133197
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|0.1|9|1469517463053965305": {
+    "avg_loss_per_round": 21.37160056797519,
+    "avg_regret_per_round": 21.07733910110954,
+    "mse": 0.8177824086424319
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|0|1911814006507609734": {
+    "avg_loss_per_round": 35.884165844709905,
+    "avg_regret_per_round": 35.59016693580136,
+    "mse": 3.0565893126715267
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|1|6026583475846750624": {
+    "avg_loss_per_round": 16.005532302668648,
+    "avg_regret_per_round": 15.711738886231991,
+    "mse": 0.5366997791299385
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|2|5818204577858959894": {
+    "avg_loss_per_round": 14.54907332149103,
+    "avg_regret_per_round": 14.254828872000981,
+    "mse": 1.0627095888820515
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|3|2682695317864351842": {
+    "avg_loss_per_round": 16.62904970194499,
+    "avg_regret_per_round": 16.334989217060908,
+    "mse": 0.745555814532845
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|4|427331349062625131": {
+    "avg_loss_per_round": 7.868790272546096,
+    "avg_regret_per_round": 7.574220406958777,
+    "mse": 0.3561392835955484
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|5|2456817457166149569": {
+    "avg_loss_per_round": 13.682337964813039,
+    "avg_regret_per_round": 13.38780279508406,
+    "mse": 0.7262728945613278
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|6|7210448613846306189": {
+    "avg_loss_per_round": 9.444845320933819,
+    "avg_regret_per_round": 9.150186273600042,
+    "mse": 0.48675854982092714
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|7|3121394920862054229": {
+    "avg_loss_per_round": 19.333458555818723,
+    "avg_regret_per_round": 19.039700689713964,
+    "mse": 1.5621085334556715
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|8|820007753739779693": {
+    "avg_loss_per_round": 14.020057386005952,
+    "avg_regret_per_round": 13.72557921274938,
+    "mse": 1.119588877095332
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|1.0|9|5009050710329431893": {
+    "avg_loss_per_round": 11.203498303720647,
+    "avg_regret_per_round": 10.909124827493663,
+    "mse": 0.5473145321880941
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|0|8130411401363933950": {
+    "avg_loss_per_round": 2.655056514002221,
+    "avg_regret_per_round": 2.3601325692206214,
+    "mse": 0.1502643312604893
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|1|4118621011100117752": {
+    "avg_loss_per_round": 2.2280104392925373,
+    "avg_regret_per_round": 1.9341216714983305,
+    "mse": 0.10065311526248784
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|2|6444311522790120075": {
+    "avg_loss_per_round": 2.3220130184683527,
+    "avg_regret_per_round": 2.0279945806911632,
+    "mse": 0.09787212291162545
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|3|3008648044894283013": {
+    "avg_loss_per_round": 2.590774766550366,
+    "avg_regret_per_round": 2.2962207669918633,
+    "mse": 0.17218729723456047
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|4|8980639664935625358": {
+    "avg_loss_per_round": 2.5168251143315072,
+    "avg_regret_per_round": 2.222988705708972,
+    "mse": 0.17053193251804954
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|5|4207655904364742808": {
+    "avg_loss_per_round": 2.4988244400333315,
+    "avg_regret_per_round": 2.20428469260519,
+    "mse": 0.11619925670788452
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|6|9017537515440910319": {
+    "avg_loss_per_round": 2.0200378058495962,
+    "avg_regret_per_round": 1.7254166864711507,
+    "mse": 0.075778328168
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|7|5664355135315271998": {
+    "avg_loss_per_round": 2.6654868515466923,
+    "avg_regret_per_round": 2.371460805456583,
+    "mse": 0.18812077945298541
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|8|2209387759938746540": {
+    "avg_loss_per_round": 2.2883989292431357,
+    "avg_regret_per_round": 1.9944597268302082,
+    "mse": 0.11580200973495205
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|9|grid|10.0|9|8576719382024767734": {
+    "avg_loss_per_round": 2.499712465595058,
+    "avg_regret_per_round": 2.2059813031179636,
+    "mse": 0.11945765496992766
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|0|41917080832959371": {
+    "avg_loss_per_round": 42.0171972171766,
+    "avg_regret_per_round": 41.721950593691055,
+    "mse": 2.610237842778102
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|1|2686561875939377449": {
+    "avg_loss_per_round": 23.585936761008373,
+    "avg_regret_per_round": 23.292017001281394,
+    "mse": 0.4817184237322418
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|2|1838262025741480423": {
+    "avg_loss_per_round": 44.979282828785365,
+    "avg_regret_per_round": 44.68543052659341,
+    "mse": 2.774611431752223
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|3|6942976268857793173": {
+    "avg_loss_per_round": 39.79366092942152,
+    "avg_regret_per_round": 39.49905079023311,
+    "mse": 2.340826165362136
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|4|1550280658090455222": {
+    "avg_loss_per_round": 26.73861184299703,
+    "avg_regret_per_round": 26.443178657216986,
+    "mse": 1.0507719446933486
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|5|1543210410694263072": {
+    "avg_loss_per_round": 22.727440459534897,
+    "avg_regret_per_round": 22.434849753616064,
+    "mse": 0.4652956657613001
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|6|5280449265968592415": {
+    "avg_loss_per_round": 22.272377700341515,
+    "avg_regret_per_round": 21.977184455694637,
+    "mse": 0.5363261481237098
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|7|9206651594752066927": {
+    "avg_loss_per_round": 25.392601577783758,
+    "avg_regret_per_round": 25.09721656441571,
+    "mse": 0.6108867115382065
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|8|3179119613491043014": {
+    "avg_loss_per_round": 22.749338930582677,
+    "avg_regret_per_round": 22.45521474986675,
+    "mse": 0.5721513491175282
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|0.1|9|6376606773990246933": {
+    "avg_loss_per_round": 59.837794032028704,
+    "avg_regret_per_round": 59.54352964414249,
+    "mse": 4.046369182046366
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|0|3088226486139512135": {
+    "avg_loss_per_round": 17.17765830198131,
+    "avg_regret_per_round": 16.882483464614335,
+    "mse": 1.372998336097391
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|1|4345077605130352319": {
+    "avg_loss_per_round": 23.510267565289475,
+    "avg_regret_per_round": 23.21522542826894,
+    "mse": 1.541313365818121
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|2|5766744834066159811": {
+    "avg_loss_per_round": 16.9038960206691,
+    "avg_regret_per_round": 16.608221457705977,
+    "mse": 0.6422421621685017
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|3|4189286593183916694": {
+    "avg_loss_per_round": 6.724613040643336,
+    "avg_regret_per_round": 6.432664460799972,
+    "mse": 0.1448853676318068
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|4|8786388263594096359": {
+    "avg_loss_per_round": 17.858970261615948,
+    "avg_regret_per_round": 17.56640222759058,
+    "mse": 1.1798558707309785
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|5|9135123494761826801": {
+    "avg_loss_per_round": 13.123470377825337,
+    "avg_regret_per_round": 12.828158216054767,
+    "mse": 0.6465066576169117
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|6|5746569927730858172": {
+    "avg_loss_per_round": 16.048794177920502,
+    "avg_regret_per_round": 15.753671829914113,
+    "mse": 0.6540736045858463
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|7|7398682794354991709": {
+    "avg_loss_per_round": 20.851729301347607,
+    "avg_regret_per_round": 20.55780530831901,
+    "mse": 0.7025592488554087
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|8|6395211194701125875": {
+    "avg_loss_per_round": 17.06644713567457,
+    "avg_regret_per_round": 16.772564259242856,
+    "mse": 0.905330327578254
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|1.0|9|8698523497459759209": {
+    "avg_loss_per_round": 13.415387115213381,
+    "avg_regret_per_round": 13.121776943013844,
+    "mse": 0.2542294654076476
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|0|3205405797716470468": {
+    "avg_loss_per_round": 4.182991371438612,
+    "avg_regret_per_round": 3.8900617007203646,
+    "mse": 0.20639691721770867
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|1|1624782332916862537": {
+    "avg_loss_per_round": 4.1278858248979144,
+    "avg_regret_per_round": 3.8337998436763874,
+    "mse": 0.21794297637147522
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|2|2964308121691776132": {
+    "avg_loss_per_round": 4.612193475950798,
+    "avg_regret_per_round": 4.318303088625314,
+    "mse": 0.2419999186383788
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|3|375370219233945523": {
+    "avg_loss_per_round": 6.291981561675016,
+    "avg_regret_per_round": 5.997925808068969,
+    "mse": 0.4730156426185877
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|4|3445460867022524167": {
+    "avg_loss_per_round": 4.713319943418497,
+    "avg_regret_per_round": 4.419407675161059,
+    "mse": 0.29367746410067624
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|5|1365145045219634355": {
+    "avg_loss_per_round": 5.1326135924388545,
+    "avg_regret_per_round": 4.839088909974765,
+    "mse": 0.3206201413622305
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|6|8501896022851961231": {
+    "avg_loss_per_round": 4.2994973927427935,
+    "avg_regret_per_round": 4.006738630849577,
+    "mse": 0.19959057910986078
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|7|3527179395821217966": {
+    "avg_loss_per_round": 5.4965874860060255,
+    "avg_regret_per_round": 5.2030825195077215,
+    "mse": 0.39992033369558794
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|8|4314998772409266162": {
+    "avg_loss_per_round": 4.218959149567257,
+    "avg_regret_per_round": 3.9243074775886857,
+    "mse": 0.254256768073433
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|9|grid|10.0|9|180450386036043395": {
+    "avg_loss_per_round": 4.840882178541361,
+    "avg_regret_per_round": 4.547046206180556,
+    "mse": 0.3094682648106592
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|0|5587866870262528403": {
+    "avg_loss_per_round": 62.45830485987289,
+    "avg_regret_per_round": 62.16503612981545,
+    "mse": 1.6764616693683008
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|1|6851348915376509266": {
+    "avg_loss_per_round": 67.95601064449454,
+    "avg_regret_per_round": 67.65712114465197,
+    "mse": 2.242157089395616
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|2|4710969475410280455": {
+    "avg_loss_per_round": 62.297515907591055,
+    "avg_regret_per_round": 62.00009837080992,
+    "mse": 1.642784876427042
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|3|3972460057621241696": {
+    "avg_loss_per_round": 56.00384496066194,
+    "avg_regret_per_round": 55.71062731142991,
+    "mse": 0.954605093979595
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|4|3392146732412083427": {
+    "avg_loss_per_round": 59.12909516354374,
+    "avg_regret_per_round": 58.83716647293657,
+    "mse": 1.2807305187866929
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|5|8565574922161208634": {
+    "avg_loss_per_round": 57.119940206487364,
+    "avg_regret_per_round": 56.81907937657412,
+    "mse": 1.0615544713931055
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|6|2123356961974454110": {
+    "avg_loss_per_round": 49.90504222481121,
+    "avg_regret_per_round": 49.611758459823314,
+    "mse": 0.2963630659987736
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|7|6524276739902292584": {
+    "avg_loss_per_round": 63.62301528962408,
+    "avg_regret_per_round": 63.3360681602082,
+    "mse": 1.7735466373128244
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|8|8733236837289441273": {
+    "avg_loss_per_round": 60.687352088155144,
+    "avg_regret_per_round": 60.39508409475335,
+    "mse": 1.4587144689623943
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|0.1|9|6094959709988189622": {
+    "avg_loss_per_round": 52.03691724852089,
+    "avg_regret_per_round": 51.74462080938033,
+    "mse": 0.5243332110301504
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|0|1748907119602094465": {
+    "avg_loss_per_round": 21.042725048499186,
+    "avg_regret_per_round": 20.751438144585002,
+    "mse": 1.3361113985011335
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|1|8219550737373137422": {
+    "avg_loss_per_round": 17.072506266247423,
+    "avg_regret_per_round": 16.77721894588954,
+    "mse": 0.473666159057339
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|2|8465427159770827351": {
+    "avg_loss_per_round": 14.908669893919614,
+    "avg_regret_per_round": 14.62236121635995,
+    "mse": 0.26143444661744153
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|3|2649495675612042699": {
+    "avg_loss_per_round": 43.37229369160115,
+    "avg_regret_per_round": 43.08087017089581,
+    "mse": 3.6261302494819776
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|4|4662470019082757667": {
+    "avg_loss_per_round": 22.604952019879764,
+    "avg_regret_per_round": 22.314438837170854,
+    "mse": 1.337648688396918
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|5|1821139087834212537": {
+    "avg_loss_per_round": 31.731435168832064,
+    "avg_regret_per_round": 31.44081169182804,
+    "mse": 2.317070416905017
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|6|6942895760006267892": {
+    "avg_loss_per_round": 18.7309422545118,
+    "avg_regret_per_round": 18.44597556716614,
+    "mse": 0.9458207023680013
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|7|8557970007031978592": {
+    "avg_loss_per_round": 17.412579567204336,
+    "avg_regret_per_round": 17.11506063443623,
+    "mse": 0.4749080058040108
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|8|6434074128676621700": {
+    "avg_loss_per_round": 24.426949512411404,
+    "avg_regret_per_round": 24.131034966376696,
+    "mse": 1.6451817705613128
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|1.0|9|5385482443240514988": {
+    "avg_loss_per_round": 19.494628952368373,
+    "avg_regret_per_round": 19.203021845247573,
+    "mse": 0.9080919075593038
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|0|4170127799513522964": {
+    "avg_loss_per_round": 9.555368745207922,
+    "avg_regret_per_round": 9.264106992600885,
+    "mse": 0.4714354298909263
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|1|1940162269603849866": {
+    "avg_loss_per_round": 9.348141332360493,
+    "avg_regret_per_round": 9.048679025032063,
+    "mse": 0.41294490050255944
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|2|1956882548463129746": {
+    "avg_loss_per_round": 8.114615294151688,
+    "avg_regret_per_round": 7.812583097239276,
+    "mse": 0.30814997042767395
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|3|204072755157374200": {
+    "avg_loss_per_round": 7.666673848003883,
+    "avg_regret_per_round": 7.359984295981902,
+    "mse": 0.21834406119546532
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|4|8237887488636673271": {
+    "avg_loss_per_round": 11.58915145131462,
+    "avg_regret_per_round": 11.296472264558641,
+    "mse": 0.6856578863397951
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|5|7824415605967261721": {
+    "avg_loss_per_round": 9.11601143263182,
+    "avg_regret_per_round": 8.828669112401474,
+    "mse": 0.41374414511153346
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|6|1479981912692271983": {
+    "avg_loss_per_round": 11.940583116700893,
+    "avg_regret_per_round": 11.642191194976913,
+    "mse": 0.7199175635752242
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|7|2951289038716546874": {
+    "avg_loss_per_round": 9.781404385910031,
+    "avg_regret_per_round": 9.486259679710605,
+    "mse": 0.4544202343413956
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|8|3371061184238242856": {
+    "avg_loss_per_round": 11.339944391001746,
+    "avg_regret_per_round": 11.047077562820467,
+    "mse": 0.6616951092589248
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|9|grid|10.0|9|1169529644521748553": {
+    "avg_loss_per_round": 10.928506618451886,
+    "avg_regret_per_round": 10.638292825789174,
+    "mse": 0.597766021498651
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|0|6559970365647868785": {
+    "avg_loss_per_round": 62.526599092645284,
+    "avg_regret_per_round": 62.229100340670726,
+    "mse": 1.0551814415002974
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|1|3079671664413040370": {
+    "avg_loss_per_round": 65.48553333244146,
+    "avg_regret_per_round": 65.18196650712507,
+    "mse": 1.5081984799489703
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|2|4008281773559168510": {
+    "avg_loss_per_round": 60.87313706425528,
+    "avg_regret_per_round": 60.566478749943705,
+    "mse": 1.0235375466027772
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|3|246633759751455498": {
+    "avg_loss_per_round": 60.22202206506373,
+    "avg_regret_per_round": 59.94467039311145,
+    "mse": 0.98599141018574
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|4|178656734362706809": {
+    "avg_loss_per_round": 61.81867788026437,
+    "avg_regret_per_round": 61.55068880090331,
+    "mse": 1.049149769246201
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|5|2730281080583048226": {
+    "avg_loss_per_round": 60.69385625937021,
+    "avg_regret_per_round": 60.40287870750734,
+    "mse": 1.0011665390877018
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|6|918128846936727304": {
+    "avg_loss_per_round": 65.70382909644,
+    "avg_regret_per_round": 65.38731479130907,
+    "mse": 1.5019841468470114
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|7|1312681762870816357": {
+    "avg_loss_per_round": 64.9110465001275,
+    "avg_regret_per_round": 64.62023402180867,
+    "mse": 1.4700517464177911
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|8|6172074289712992225": {
+    "avg_loss_per_round": 68.15904318930396,
+    "avg_regret_per_round": 67.85087780947511,
+    "mse": 1.8587761212214904
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|0.1|9|7911390881725986217": {
+    "avg_loss_per_round": 62.1196109210932,
+    "avg_regret_per_round": 61.829825737461654,
+    "mse": 1.0057147110052582
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|0|2793651767748976010": {
+    "avg_loss_per_round": 31.970759390195035,
+    "avg_regret_per_round": 31.668463600986527,
+    "mse": 0.8953945194067443
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|1|5426478409300235877": {
+    "avg_loss_per_round": 27.38274983460836,
+    "avg_regret_per_round": 27.069530029980815,
+    "mse": 0.4015111127973716
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|2|9000273818364740927": {
+    "avg_loss_per_round": 43.91531404612224,
+    "avg_regret_per_round": 43.60407381479115,
+    "mse": 1.9817285734637928
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|3|1995716682612980740": {
+    "avg_loss_per_round": 29.190929322454398,
+    "avg_regret_per_round": 28.89251499042999,
+    "mse": 0.25876171864821296
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|4|7969791352931707783": {
+    "avg_loss_per_round": 25.859928335746474,
+    "avg_regret_per_round": 25.581228060208257,
+    "mse": 0.3452320091661749
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|5|8832895551571648066": {
+    "avg_loss_per_round": 33.754586976140835,
+    "avg_regret_per_round": 33.463626923679776,
+    "mse": 1.069054114990419
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|6|8240209963922280452": {
+    "avg_loss_per_round": 34.34352832873346,
+    "avg_regret_per_round": 34.048297781215915,
+    "mse": 1.1258007043234468
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|7|2388327555615545101": {
+    "avg_loss_per_round": 27.392750014945705,
+    "avg_regret_per_round": 27.107229738729547,
+    "mse": 0.46540772407640874
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|8|4527753107490155303": {
+    "avg_loss_per_round": 50.43962367471035,
+    "avg_regret_per_round": 50.15812589061514,
+    "mse": 3.0044355940299687
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|1.0|9|6206173700319718071": {
+    "avg_loss_per_round": 33.94110174724749,
+    "avg_regret_per_round": 33.64249399120158,
+    "mse": 0.8649709033203469
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|0|312249524489885413": {
+    "avg_loss_per_round": 27.807321105706816,
+    "avg_regret_per_round": 27.496087560180783,
+    "mse": 1.2924900755476016
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|1|2431620234831756583": {
+    "avg_loss_per_round": 21.22090799396855,
+    "avg_regret_per_round": 20.9193020102075,
+    "mse": 0.5100574960297596
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|2|5293214460681516695": {
+    "avg_loss_per_round": 22.329710107230323,
+    "avg_regret_per_round": 22.041137407386845,
+    "mse": 0.612843136507427
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|3|6202221297666298690": {
+    "avg_loss_per_round": 21.038891810411094,
+    "avg_regret_per_round": 20.744703332811667,
+    "mse": 0.4780792761838369
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|4|937287925897744321": {
+    "avg_loss_per_round": 23.411309575480114,
+    "avg_regret_per_round": 23.103824087755164,
+    "mse": 0.8263218034921946
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|5|9073301392190643987": {
+    "avg_loss_per_round": 26.864882038915038,
+    "avg_regret_per_round": 26.543830874163774,
+    "mse": 1.2475548366710463
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|6|5180166652089843245": {
+    "avg_loss_per_round": 19.863486137949682,
+    "avg_regret_per_round": 19.574791183461947,
+    "mse": 0.36569165050819624
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|7|8303719607918509114": {
+    "avg_loss_per_round": 23.82507956949477,
+    "avg_regret_per_round": 23.531381507993,
+    "mse": 0.7951665444673764
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|8|1361454070944854239": {
+    "avg_loss_per_round": 22.739634744256797,
+    "avg_regret_per_round": 22.425085970327757,
+    "mse": 0.6693781901257497
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|9|grid|10.0|9|9159995533002232445": {
+    "avg_loss_per_round": 22.375650816689078,
+    "avg_regret_per_round": 22.059190950260543,
+    "mse": 0.6995681704914599
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|0|4608342108667166150": {
+    "avg_loss_per_round": 20.787656043392108,
+    "avg_regret_per_round": 20.49435498729688,
+    "mse": 0.5625392128631516
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|1|4891626086764298603": {
+    "avg_loss_per_round": 22.39511837086374,
+    "avg_regret_per_round": 22.10067193919566,
+    "mse": 0.7337083908036671
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|2|1382721854287203688": {
+    "avg_loss_per_round": 21.425305164132375,
+    "avg_regret_per_round": 21.13090913831284,
+    "mse": 0.9309165822422821
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|3|9154784056656675889": {
+    "avg_loss_per_round": 50.409383753049326,
+    "avg_regret_per_round": 50.11621987001053,
+    "mse": 4.208856314404661
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|4|4864110220550423215": {
+    "avg_loss_per_round": 29.613297570661604,
+    "avg_regret_per_round": 29.319814165034405,
+    "mse": 1.6218921061697096
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|5|7607610584802248550": {
+    "avg_loss_per_round": 15.959732594055854,
+    "avg_regret_per_round": 15.665148133335675,
+    "mse": 0.4835777183498349
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|6|4601293205392285591": {
+    "avg_loss_per_round": 114.65173364551478,
+    "avg_regret_per_round": 114.35731280338686,
+    "mse": 10.571984329824842
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|7|4991130294720019819": {
+    "avg_loss_per_round": 24.523379658296413,
+    "avg_regret_per_round": 24.228804855317293,
+    "mse": 1.02749055524049
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|8|533352623318335065": {
+    "avg_loss_per_round": 34.364085015524516,
+    "avg_regret_per_round": 34.07080222261123,
+    "mse": 2.1338693875087142
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|0.1|9|8974909405452456308": {
+    "avg_loss_per_round": 41.8771303533339,
+    "avg_regret_per_round": 41.583414075048545,
+    "mse": 2.2490467538276535
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|0|6131323262934199264": {
+    "avg_loss_per_round": 8.897642316886056,
+    "avg_regret_per_round": 8.60405115634076,
+    "mse": 0.2889410011550713
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|1|3752312174158657238": {
+    "avg_loss_per_round": 6.523398923865398,
+    "avg_regret_per_round": 6.229722989670295,
+    "mse": 0.26733194287174766
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|2|1457655826690249194": {
+    "avg_loss_per_round": 36.7031660879014,
+    "avg_regret_per_round": 36.40981339444726,
+    "mse": 3.0741337701696114
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|3|6869915616074842531": {
+    "avg_loss_per_round": 14.377152107256773,
+    "avg_regret_per_round": 14.082723740149905,
+    "mse": 0.6186475048715757
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|4|6276497587926566266": {
+    "avg_loss_per_round": 12.18141698936991,
+    "avg_regret_per_round": 11.88624225351103,
+    "mse": 0.5741245325891557
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|5|3976977507225587396": {
+    "avg_loss_per_round": 16.164563088454262,
+    "avg_regret_per_round": 15.86975063801683,
+    "mse": 1.113386015279341
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|6|5110370751323359455": {
+    "avg_loss_per_round": 10.700321478568382,
+    "avg_regret_per_round": 10.406624225323142,
+    "mse": 0.6296589870326674
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|7|6733696956323347763": {
+    "avg_loss_per_round": 19.933741769368538,
+    "avg_regret_per_round": 19.640422499687112,
+    "mse": 1.7388831867219579
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|8|7527646460418267634": {
+    "avg_loss_per_round": 11.194852233667584,
+    "avg_regret_per_round": 10.899214955986192,
+    "mse": 0.7295660788737721
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|1.0|9|5255016648905190048": {
+    "avg_loss_per_round": 10.675050184972491,
+    "avg_regret_per_round": 10.381813194350507,
+    "mse": 0.35621982684302794
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|0|8320143278443902511": {
+    "avg_loss_per_round": 3.6054771338471006,
+    "avg_regret_per_round": 3.310425330362211,
+    "mse": 0.15630277323033928
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|1|2506901302421907693": {
+    "avg_loss_per_round": 3.400791300775473,
+    "avg_regret_per_round": 3.106444158094085,
+    "mse": 0.2290925455860894
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|2|8289009991051141893": {
+    "avg_loss_per_round": 3.0974978593337945,
+    "avg_regret_per_round": 2.804733751287793,
+    "mse": 0.17029720061461512
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|3|11265884352905577": {
+    "avg_loss_per_round": 3.55863875512009,
+    "avg_regret_per_round": 3.2630513832966908,
+    "mse": 0.21721506529508589
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|4|1573242141777849075": {
+    "avg_loss_per_round": 3.5249763789564597,
+    "avg_regret_per_round": 3.230171861713053,
+    "mse": 0.21785911192335228
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|5|8967035380943552081": {
+    "avg_loss_per_round": 3.672902912565232,
+    "avg_regret_per_round": 3.3795127672937277,
+    "mse": 0.1951672735389815
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|6|2154871547184691001": {
+    "avg_loss_per_round": 3.861085147873361,
+    "avg_regret_per_round": 3.566101775333749,
+    "mse": 0.2740254355416406
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|7|6266923485752949323": {
+    "avg_loss_per_round": 3.0624289611307316,
+    "avg_regret_per_round": 2.768528607809629,
+    "mse": 0.17550371676361312
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|8|865001955575643893": {
+    "avg_loss_per_round": 3.3219715750056085,
+    "avg_regret_per_round": 3.0284175145564753,
+    "mse": 0.17254671630369753
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|9|grid|10.0|9|7390239738256602911": {
+    "avg_loss_per_round": 4.468190752595643,
+    "avg_regret_per_round": 4.174364673913318,
+    "mse": 0.3659643681078631
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|0|2429674798615552703": {
+    "avg_loss_per_round": 41.429242919936726,
+    "avg_regret_per_round": 41.13460652082671,
+    "mse": 1.4160355720885587
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|1|5125851814501886665": {
+    "avg_loss_per_round": 32.844807533512075,
+    "avg_regret_per_round": 32.54905042260711,
+    "mse": 0.4435494038680304
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|2|9181046713047876192": {
+    "avg_loss_per_round": 52.20686020497293,
+    "avg_regret_per_round": 51.91306557027806,
+    "mse": 2.2934885088779082
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|3|469323877488898724": {
+    "avg_loss_per_round": 41.025944999774985,
+    "avg_regret_per_round": 40.730357067991534,
+    "mse": 1.1702121634440652
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|4|541330841308816184": {
+    "avg_loss_per_round": 35.20717064068421,
+    "avg_regret_per_round": 34.91397481196614,
+    "mse": 0.4513349460306952
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|5|6521070293924867340": {
+    "avg_loss_per_round": 48.401711201252986,
+    "avg_regret_per_round": 48.10745618541685,
+    "mse": 1.836156609654901
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|6|7375026077561774068": {
+    "avg_loss_per_round": 42.37364632591364,
+    "avg_regret_per_round": 42.080442932521215,
+    "mse": 1.3102423208258436
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|7|2953841225091886001": {
+    "avg_loss_per_round": 42.42451631409607,
+    "avg_regret_per_round": 42.12632876015796,
+    "mse": 1.4401354117088316
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|8|3904824535828734814": {
+    "avg_loss_per_round": 49.45745234696967,
+    "avg_regret_per_round": 49.16659389329375,
+    "mse": 2.003689893363546
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|0.1|9|4550911169369281339": {
+    "avg_loss_per_round": 34.70453144368011,
+    "avg_regret_per_round": 34.40859567375526,
+    "mse": 0.6469183201857706
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|0|6991583562135124893": {
+    "avg_loss_per_round": 9.70479412650093,
+    "avg_regret_per_round": 9.411978475704347,
+    "mse": 0.33997595454218704
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|1|2962970355037243284": {
+    "avg_loss_per_round": 18.211244381716618,
+    "avg_regret_per_round": 17.91829989075158,
+    "mse": 0.9398762606918839
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|2|9163925775250263598": {
+    "avg_loss_per_round": 15.052758873018005,
+    "avg_regret_per_round": 14.759585703550927,
+    "mse": 0.6921121475798222
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|3|4372093842719770936": {
+    "avg_loss_per_round": 19.972067174722657,
+    "avg_regret_per_round": 19.675619704707096,
+    "mse": 0.9900537378282221
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|4|8241173111556492484": {
+    "avg_loss_per_round": 10.29314905731698,
+    "avg_regret_per_round": 10.001219413604813,
+    "mse": 0.3047624034943917
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|5|3115062085868399295": {
+    "avg_loss_per_round": 49.2958729728956,
+    "avg_regret_per_round": 48.998142649054216,
+    "mse": 4.114240710708199
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|6|8223530235202194894": {
+    "avg_loss_per_round": 27.355712053917305,
+    "avg_regret_per_round": 27.060958578296418,
+    "mse": 1.7500086428810935
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|7|2948299649928316460": {
+    "avg_loss_per_round": 14.507573564096786,
+    "avg_regret_per_round": 14.21150836247564,
+    "mse": 0.6385985919024716
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|8|4421782776356818986": {
+    "avg_loss_per_round": 11.771588156562235,
+    "avg_regret_per_round": 11.476063496216975,
+    "mse": 0.2094512060337726
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|1.0|9|6771355626357719714": {
+    "avg_loss_per_round": 22.58499739487679,
+    "avg_regret_per_round": 22.297087098503944,
+    "mse": 1.6591685333173123
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|0|116422239573690220": {
+    "avg_loss_per_round": 6.639819961073577,
+    "avg_regret_per_round": 6.347561270690992,
+    "mse": 0.3391136134832318
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|1|5469802652167724870": {
+    "avg_loss_per_round": 6.470033791573669,
+    "avg_regret_per_round": 6.175531836211013,
+    "mse": 0.3518364024494603
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|2|2564843296249673122": {
+    "avg_loss_per_round": 6.538614987891151,
+    "avg_regret_per_round": 6.248473858906472,
+    "mse": 0.3413582853642348
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|3|226812209233138022": {
+    "avg_loss_per_round": 8.416916952972734,
+    "avg_regret_per_round": 8.120984238861796,
+    "mse": 0.5472412270561519
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|4|9159702905718628166": {
+    "avg_loss_per_round": 6.991817358082269,
+    "avg_regret_per_round": 6.695160196114029,
+    "mse": 0.39711853483695975
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|5|5998597197072911375": {
+    "avg_loss_per_round": 7.135506378765984,
+    "avg_regret_per_round": 6.84067619846541,
+    "mse": 0.43161376680417585
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|6|5369423614201916895": {
+    "avg_loss_per_round": 5.630893509367415,
+    "avg_regret_per_round": 5.333426789439094,
+    "mse": 0.21978111711786652
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|7|8315897541374812400": {
+    "avg_loss_per_round": 6.226940728833427,
+    "avg_regret_per_round": 5.931617739668995,
+    "mse": 0.3345468582083233
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|8|5369991646402589634": {
+    "avg_loss_per_round": 6.214088924049024,
+    "avg_regret_per_round": 5.922635814027893,
+    "mse": 0.3316526284403047
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|9|grid|10.0|9|3101022120679535841": {
+    "avg_loss_per_round": 8.54759770600751,
+    "avg_regret_per_round": 8.253348899868,
+    "mse": 0.5707739629088433
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|0|2059564677440274098": {
+    "avg_loss_per_round": 63.90885731294748,
+    "avg_regret_per_round": 63.62211949735542,
+    "mse": 1.2656583196033786
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|1|7394842069287880550": {
+    "avg_loss_per_round": 59.9903394033181,
+    "avg_regret_per_round": 59.690041001407906,
+    "mse": 0.8607640544881323
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|2|8327842589846410078": {
+    "avg_loss_per_round": 60.07053820932512,
+    "avg_regret_per_round": 59.79231430858439,
+    "mse": 0.914842751507741
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|3|3323895947880134456": {
+    "avg_loss_per_round": 66.14283303182137,
+    "avg_regret_per_round": 65.84327139002137,
+    "mse": 1.505058301723804
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|4|2989144211143756864": {
+    "avg_loss_per_round": 70.02698798871513,
+    "avg_regret_per_round": 69.73236587229303,
+    "mse": 1.993634070853804
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|5|4689862440971807334": {
+    "avg_loss_per_round": 63.59416467104934,
+    "avg_regret_per_round": 63.30433669691752,
+    "mse": 1.3025981091017134
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|6|1029146132654900641": {
+    "avg_loss_per_round": 65.4873384977586,
+    "avg_regret_per_round": 65.19368866187014,
+    "mse": 1.4526091837667512
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|7|7757099647928651485": {
+    "avg_loss_per_round": 66.34134597825157,
+    "avg_regret_per_round": 66.04832694126797,
+    "mse": 1.6132789187460843
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|8|2413965875728304233": {
+    "avg_loss_per_round": 63.01849336757,
+    "avg_regret_per_round": 62.712900292691316,
+    "mse": 1.1824105284788267
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|0.1|9|5891214502625800205": {
+    "avg_loss_per_round": 65.28535232793054,
+    "avg_regret_per_round": 64.99592229796998,
+    "mse": 1.4103583481183923
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|0|4183746657068095701": {
+    "avg_loss_per_round": 20.060162527637345,
+    "avg_regret_per_round": 19.765891517707725,
+    "mse": 0.4663105916934891
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|1|8714912545412845519": {
+    "avg_loss_per_round": 21.516566385613217,
+    "avg_regret_per_round": 21.226515532517727,
+    "mse": 0.6042910129078695
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|2|6197485822641410019": {
+    "avg_loss_per_round": 25.43489017938517,
+    "avg_regret_per_round": 25.132640619918593,
+    "mse": 1.0164652485535581
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|3|4649636984338066238": {
+    "avg_loss_per_round": 27.377423703430747,
+    "avg_regret_per_round": 27.08015382388805,
+    "mse": 0.9411229504318871
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|4|673949190453199920": {
+    "avg_loss_per_round": 21.58441526547116,
+    "avg_regret_per_round": 21.3037016545036,
+    "mse": 0.2844225308782956
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|5|6297059559027941885": {
+    "avg_loss_per_round": 23.607154051017016,
+    "avg_regret_per_round": 23.318147129136833,
+    "mse": 0.601153026386172
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|6|4208047302699139840": {
+    "avg_loss_per_round": 21.791738124159096,
+    "avg_regret_per_round": 21.507276224691683,
+    "mse": 0.487132023507276
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|7|2717755869975600247": {
+    "avg_loss_per_round": 51.12433017941443,
+    "avg_regret_per_round": 50.82079975727792,
+    "mse": 3.87857200184354
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|8|3730445236652403899": {
+    "avg_loss_per_round": 21.05270046272178,
+    "avg_regret_per_round": 20.764222262109573,
+    "mse": 0.6060796889947863
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|1.0|9|5217476384481915472": {
+    "avg_loss_per_round": 56.08016718399548,
+    "avg_regret_per_round": 55.7886436688801,
+    "mse": 4.380355710053943
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|0|4716385122683109753": {
+    "avg_loss_per_round": 14.403564454997827,
+    "avg_regret_per_round": 14.094934772294486,
+    "mse": 0.5390173286693161
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|1|5773470248131968839": {
+    "avg_loss_per_round": 12.674826580844803,
+    "avg_regret_per_round": 12.374006876812564,
+    "mse": 0.33713238496398024
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|2|5461033454791939235": {
+    "avg_loss_per_round": 15.487316592572942,
+    "avg_regret_per_round": 15.193162211534679,
+    "mse": 0.6897791713698135
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|3|3797423528967553839": {
+    "avg_loss_per_round": 14.098587921247002,
+    "avg_regret_per_round": 13.798122980630714,
+    "mse": 0.45049220223675274
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|4|8667790606222366933": {
+    "avg_loss_per_round": 16.143459973852796,
+    "avg_regret_per_round": 15.845865255863796,
+    "mse": 0.7469145733955781
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|5|6085483443126284497": {
+    "avg_loss_per_round": 12.06302806232263,
+    "avg_regret_per_round": 11.784598212329662,
+    "mse": 0.27955902280248973
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|6|7674619189941475678": {
+    "avg_loss_per_round": 14.51235888389774,
+    "avg_regret_per_round": 14.21080637580167,
+    "mse": 0.4755671486069476
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|7|3339172896073895317": {
+    "avg_loss_per_round": 18.53451924095065,
+    "avg_regret_per_round": 18.238442173086195,
+    "mse": 1.0150468090374762
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|8|5240836209498258786": {
+    "avg_loss_per_round": 15.439777756887484,
+    "avg_regret_per_round": 15.150551281069614,
+    "mse": 0.6535626270597394
+  },
+  "impact_epsilon_and_T|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|9|grid|10.0|9|6187880306299925546": {
+    "avg_loss_per_round": 18.097863260122683,
+    "avg_regret_per_round": 17.80118977631622,
+    "mse": 0.9538000951272667
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|0|3992765393078208805": {
+    "avg_loss_per_round": 23.38846782519971,
+    "avg_regret_per_round": 22.210797675747212,
+    "mse": 0.2441986054832038
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|1|7713825299899637105": {
+    "avg_loss_per_round": 24.020328106881895,
+    "avg_regret_per_round": 22.844377964386403,
+    "mse": 0.3202806768158335
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|2|4354145577213463802": {
+    "avg_loss_per_round": 32.52577391652157,
+    "avg_regret_per_round": 31.350062865326247,
+    "mse": 0.6087511079771079
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|3|3673093007683716553": {
+    "avg_loss_per_round": 25.68129024251812,
+    "avg_regret_per_round": 24.50433014549672,
+    "mse": 0.2674826448156959
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|4|6517808288305245796": {
+    "avg_loss_per_round": 45.327873170041656,
+    "avg_regret_per_round": 44.15185134622564,
+    "mse": 0.785233456055544
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|5|9200591476513291821": {
+    "avg_loss_per_round": 32.82415779634729,
+    "avg_regret_per_round": 31.649094368282782,
+    "mse": 0.2910343827170124
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|6|2955946460098450502": {
+    "avg_loss_per_round": 25.948468848980333,
+    "avg_regret_per_round": 24.770243775541726,
+    "mse": 0.41430815608582433
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|7|2143439336554939581": {
+    "avg_loss_per_round": 22.43318375551486,
+    "avg_regret_per_round": 21.257853101550403,
+    "mse": 0.3253684509014906
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|8|7236263515589511031": {
+    "avg_loss_per_round": 46.48091181708179,
+    "avg_regret_per_round": 45.304706479692676,
+    "mse": 0.9048301187386274
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|complete|1.0|9|1004075261994803777": {
+    "avg_loss_per_round": 39.52113417893455,
+    "avg_regret_per_round": 38.34403772358197,
+    "mse": 0.6247056080771238
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|0|2426074970911327993": {
+    "avg_loss_per_round": 13.464441753313455,
+    "avg_regret_per_round": 12.286886019598152,
+    "mse": 0.22087942182816828
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|1|126563606692233005": {
+    "avg_loss_per_round": 24.73276312166348,
+    "avg_regret_per_round": 23.55694207215523,
+    "mse": 0.5809453186514254
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|2|1365543787704360445": {
+    "avg_loss_per_round": 12.07964520501525,
+    "avg_regret_per_round": 10.903937260361307,
+    "mse": 0.11751594500781992
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|3|644466556258273282": {
+    "avg_loss_per_round": 9.743974407212209,
+    "avg_regret_per_round": 8.565436632413205,
+    "mse": 0.10452672509745725
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|4|6386882933192046254": {
+    "avg_loss_per_round": 18.63440443379741,
+    "avg_regret_per_round": 17.458381332965068,
+    "mse": 0.3309786690388782
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|5|8446025512549489994": {
+    "avg_loss_per_round": 15.492413899094403,
+    "avg_regret_per_round": 14.315909128164328,
+    "mse": 0.3423224267948108
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|6|7867584805882200473": {
+    "avg_loss_per_round": 14.89971073605211,
+    "avg_regret_per_round": 13.723146118007005,
+    "mse": 0.2817710961758244
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|7|8989706084688486033": {
+    "avg_loss_per_round": 18.720946380302777,
+    "avg_regret_per_round": 17.545858848873642,
+    "mse": 0.3957216138810619
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|8|6333269489551336069": {
+    "avg_loss_per_round": 11.647481649914194,
+    "avg_regret_per_round": 10.47042591340201,
+    "mse": 0.08583869365635421
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|cycle|1.0|9|1160239785221295174": {
+    "avg_loss_per_round": 8.422890876041436,
+    "avg_regret_per_round": 7.247080642906145,
+    "mse": 0.07373194419259016
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|0|4864101375448179708": {
+    "avg_loss_per_round": 18.856081627481576,
+    "avg_regret_per_round": 17.677674876290986,
+    "mse": 0.38153063937114834
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|1|6709135131609021515": {
+    "avg_loss_per_round": 16.500401163764504,
+    "avg_regret_per_round": 15.323789432551873,
+    "mse": 0.24214173396739314
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|2|5711242057788413170": {
+    "avg_loss_per_round": 15.887356149036014,
+    "avg_regret_per_round": 14.710821356395723,
+    "mse": 0.14471675518182808
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|3|1300138264020785477": {
+    "avg_loss_per_round": 9.192807649841773,
+    "avg_regret_per_round": 8.016501628359292,
+    "mse": 0.11992629523912217
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|4|5367631327774118783": {
+    "avg_loss_per_round": 24.08040156934309,
+    "avg_regret_per_round": 22.90351960500418,
+    "mse": 0.4927375602019009
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|5|7891272522052802482": {
+    "avg_loss_per_round": 15.403284235783156,
+    "avg_regret_per_round": 14.227389092960234,
+    "mse": 0.2009007115592164
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|6|4237406425309366038": {
+    "avg_loss_per_round": 19.183004828929935,
+    "avg_regret_per_round": 18.006916977432986,
+    "mse": 0.29578592247192614
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|7|9007203843062195581": {
+    "avg_loss_per_round": 18.62561976728027,
+    "avg_regret_per_round": 17.4477552674571,
+    "mse": 0.3081110190062817
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|8|5885978189532632071": {
+    "avg_loss_per_round": 15.978606575431085,
+    "avg_regret_per_round": 14.80007567532546,
+    "mse": 0.29166278408671864
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000000|36|grid|1.0|9|1486708482321094775": {
+    "avg_loss_per_round": 15.891861342900114,
+    "avg_regret_per_round": 14.716129896998527,
+    "mse": 0.2859038843811077
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|0|7972538297561506129": {
+    "avg_loss_per_round": 29.773003873847145,
+    "avg_regret_per_round": 28.59878835938936,
+    "mse": 0.41987704635225953
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|1|1099957485782373647": {
+    "avg_loss_per_round": 43.31968950138888,
+    "avg_regret_per_round": 42.141382546165914,
+    "mse": 0.6393457036605986
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|2|7986646218860443508": {
+    "avg_loss_per_round": 52.3051599823479,
+    "avg_regret_per_round": 51.127974486129546,
+    "mse": 0.5980809716796894
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|3|5245057575835494816": {
+    "avg_loss_per_round": 27.674548167251675,
+    "avg_regret_per_round": 26.500053062835917,
+    "mse": 0.21788924217272745
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|4|3029460206470801592": {
+    "avg_loss_per_round": 30.131468488404845,
+    "avg_regret_per_round": 28.95268163484255,
+    "mse": 0.174434857717032
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|5|5855381021884243875": {
+    "avg_loss_per_round": 34.97705877033859,
+    "avg_regret_per_round": 33.8025633135976,
+    "mse": 0.420116876578892
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|6|3865019348675006953": {
+    "avg_loss_per_round": 28.461389584798987,
+    "avg_regret_per_round": 27.28694679329144,
+    "mse": 0.12361031458012801
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|7|1514362349983695179": {
+    "avg_loss_per_round": 28.901799634830315,
+    "avg_regret_per_round": 27.726627767221323,
+    "mse": 0.39154767217491854
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|8|6211950126299577222": {
+    "avg_loss_per_round": 38.42346085906994,
+    "avg_regret_per_round": 37.24485279720245,
+    "mse": 0.6226763224132866
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|complete|1.0|9|1956575883125656928": {
+    "avg_loss_per_round": 52.41228803251796,
+    "avg_regret_per_round": 51.234842796877764,
+    "mse": 0.8278203623428383
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|0|4542995058444132127": {
+    "avg_loss_per_round": 34.15880871192515,
+    "avg_regret_per_round": 32.98287421736705,
+    "mse": 0.7086404632673119
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|1|8856138818016174014": {
+    "avg_loss_per_round": 23.42679479237413,
+    "avg_regret_per_round": 22.250727947439888,
+    "mse": 0.36820889430992626
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|2|7271801434999059329": {
+    "avg_loss_per_round": 24.567578910111262,
+    "avg_regret_per_round": 23.390502153956763,
+    "mse": 0.354755738118753
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|3|5951914432994524427": {
+    "avg_loss_per_round": 19.708523291881086,
+    "avg_regret_per_round": 18.53382136793757,
+    "mse": 0.19314551724360013
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|4|4693604128993203194": {
+    "avg_loss_per_round": 19.47723000663484,
+    "avg_regret_per_round": 18.30127542046148,
+    "mse": 0.23454068998844657
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|5|4800040475256140015": {
+    "avg_loss_per_round": 17.4522079513369,
+    "avg_regret_per_round": 16.27617062573679,
+    "mse": 0.13197585049222743
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|6|4758248149508504439": {
+    "avg_loss_per_round": 27.52670234777467,
+    "avg_regret_per_round": 26.348141437202287,
+    "mse": 0.516587129661653
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|7|8264947688777932798": {
+    "avg_loss_per_round": 28.037603375172257,
+    "avg_regret_per_round": 26.857872638589914,
+    "mse": 0.55256075048747
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|8|8354911960970247561": {
+    "avg_loss_per_round": 25.411403761041786,
+    "avg_regret_per_round": 24.23726289904635,
+    "mse": 0.41903944064804527
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|cycle|1.0|9|2377570162546638351": {
+    "avg_loss_per_round": 31.724556895549462,
+    "avg_regret_per_round": 30.547447003902498,
+    "mse": 0.607574836081562
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|0|2364838120456236631": {
+    "avg_loss_per_round": 21.614977661293562,
+    "avg_regret_per_round": 20.440354165571446,
+    "mse": 0.27273495116349683
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|1|8447441215415562338": {
+    "avg_loss_per_round": 21.206912470938025,
+    "avg_regret_per_round": 20.027954144603058,
+    "mse": 0.11558957491553791
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|2|8865431194053662779": {
+    "avg_loss_per_round": 31.75687833953838,
+    "avg_regret_per_round": 30.576369555186655,
+    "mse": 0.6009946399284154
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|3|3791504153322966556": {
+    "avg_loss_per_round": 20.149070342262885,
+    "avg_regret_per_round": 18.973026107964223,
+    "mse": 0.2920305037233611
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|4|5504214809630337807": {
+    "avg_loss_per_round": 22.176183971598807,
+    "avg_regret_per_round": 20.99607783119785,
+    "mse": 0.29168665814339595
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|5|8421115340740664413": {
+    "avg_loss_per_round": 51.03264786491539,
+    "avg_regret_per_round": 49.85511809058506,
+    "mse": 0.6000653253251491
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|6|8855182636406094527": {
+    "avg_loss_per_round": 36.11167985378678,
+    "avg_regret_per_round": 34.935571799676005,
+    "mse": 0.6953232113449126
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|7|3828601265157911727": {
+    "avg_loss_per_round": 25.68466047040289,
+    "avg_regret_per_round": 24.50538952391607,
+    "mse": 0.45630566181220245
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|8|6136304653626354013": {
+    "avg_loss_per_round": 15.200556166310763,
+    "avg_regret_per_round": 14.020715261833878,
+    "mse": 0.09063409986188767
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|100000|36|grid|1.0|9|9070317138951126205": {
+    "avg_loss_per_round": 30.572551574707784,
+    "avg_regret_per_round": 29.397034316289847,
+    "mse": 0.4036289941566712
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|0|3782207530029875236": {
+    "avg_loss_per_round": 92.53633447713399,
+    "avg_regret_per_round": 91.34680798761771,
+    "mse": 1.6179649725103549
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|1|8028967482206668916": {
+    "avg_loss_per_round": 86.5018010752041,
+    "avg_regret_per_round": 85.33218182071913,
+    "mse": 1.5943087128929063
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|2|5074717859291911221": {
+    "avg_loss_per_round": 48.033121602665986,
+    "avg_regret_per_round": 46.85773707082553,
+    "mse": 0.25268122067671156
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|3|83250872992229621": {
+    "avg_loss_per_round": 51.52271731442705,
+    "avg_regret_per_round": 50.34435722096973,
+    "mse": 0.2692718922001764
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|4|404489015310374569": {
+    "avg_loss_per_round": 52.51880340004912,
+    "avg_regret_per_round": 51.35008785772711,
+    "mse": 0.4006106793982798
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|5|8939128811776903991": {
+    "avg_loss_per_round": 80.09186626708086,
+    "avg_regret_per_round": 78.91360052864873,
+    "mse": 1.309120158681826
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|6|848736474224007471": {
+    "avg_loss_per_round": 61.94152213200483,
+    "avg_regret_per_round": 60.76462169591254,
+    "mse": 0.5027644714997784
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|7|491100614276339214": {
+    "avg_loss_per_round": 83.87541208442848,
+    "avg_regret_per_round": 82.69308191736049,
+    "mse": 1.5298145649599257
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|8|7205501872343500478": {
+    "avg_loss_per_round": 87.99462713240112,
+    "avg_regret_per_round": 86.80776523845145,
+    "mse": 1.5535404049432584
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|complete|1.0|9|2566962316619733447": {
+    "avg_loss_per_round": 66.6642683629145,
+    "avg_regret_per_round": 65.49209560966827,
+    "mse": 0.8156890745236801
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|0|4852426114911105847": {
+    "avg_loss_per_round": 50.16860658744882,
+    "avg_regret_per_round": 48.99848181988327,
+    "mse": 0.7881973407069937
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|1|488494752278858068": {
+    "avg_loss_per_round": 53.01015410383242,
+    "avg_regret_per_round": 51.83980976316298,
+    "mse": 0.845522786641751
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|2|4624063488153675007": {
+    "avg_loss_per_round": 41.42599065137843,
+    "avg_regret_per_round": 40.241921876602525,
+    "mse": 0.48497584534164195
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|3|2271383511516186937": {
+    "avg_loss_per_round": 45.63424705484518,
+    "avg_regret_per_round": 44.45317393736798,
+    "mse": 0.6434341160657642
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|4|1344726347687649394": {
+    "avg_loss_per_round": 52.28125715845787,
+    "avg_regret_per_round": 51.10584927370359,
+    "mse": 0.8448368156091438
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|5|7477862999991581990": {
+    "avg_loss_per_round": 49.941881218606206,
+    "avg_regret_per_round": 48.75875186698834,
+    "mse": 0.7659144069231134
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|6|8099763382616174193": {
+    "avg_loss_per_round": 53.769685190618056,
+    "avg_regret_per_round": 52.58124520527117,
+    "mse": 0.8587999716073594
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|7|8280006648002078473": {
+    "avg_loss_per_round": 37.753032251222564,
+    "avg_regret_per_round": 36.57274530923151,
+    "mse": 0.358564583383311
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|8|6950840328941652789": {
+    "avg_loss_per_round": 50.19443413987742,
+    "avg_regret_per_round": 49.032987499641536,
+    "mse": 0.7683668634174607
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|cycle|1.0|9|6721190956952926085": {
+    "avg_loss_per_round": 68.46526092562013,
+    "avg_regret_per_round": 67.29873582523453,
+    "mse": 1.2971905569139643
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|0|2877876951983234514": {
+    "avg_loss_per_round": 72.14157282308408,
+    "avg_regret_per_round": 70.98410013630944,
+    "mse": 1.3003197686831112
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|1|124602482768560470": {
+    "avg_loss_per_round": 41.2265526992395,
+    "avg_regret_per_round": 40.053523385803295,
+    "mse": 0.4279983075634275
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|2|4423639456207288074": {
+    "avg_loss_per_round": 34.06065883077203,
+    "avg_regret_per_round": 32.89263657448227,
+    "mse": 0.26507222862697133
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|3|190683792622444850": {
+    "avg_loss_per_round": 42.608910335060926,
+    "avg_regret_per_round": 41.41486619415419,
+    "mse": 0.1988793714268362
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|4|3032320024832508283": {
+    "avg_loss_per_round": 31.27756804395452,
+    "avg_regret_per_round": 30.10270737783149,
+    "mse": 0.15845514104934402
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|5|8999827770724671669": {
+    "avg_loss_per_round": 44.1531422129377,
+    "avg_regret_per_round": 42.97590423985756,
+    "mse": 0.5373022955596326
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|6|3566235305125421743": {
+    "avg_loss_per_round": 59.88162115903192,
+    "avg_regret_per_round": 58.69458481089663,
+    "mse": 1.0192020631093168
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|7|6229949686014742944": {
+    "avg_loss_per_round": 62.67669469650068,
+    "avg_regret_per_round": 61.516171957656574,
+    "mse": 1.0878900441276835
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|8|6961088020817403913": {
+    "avg_loss_per_round": 47.35461251395002,
+    "avg_regret_per_round": 46.16684324269077,
+    "mse": 0.6305550306083547
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|10000|36|grid|1.0|9|3622005262575773551": {
+    "avg_loss_per_round": 62.79165285121839,
+    "avg_regret_per_round": 61.612737803954296,
+    "mse": 1.0730849692054196
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|0|5503794803280422573": {
+    "avg_loss_per_round": 104.449396789392,
+    "avg_regret_per_round": 103.24140859034648,
+    "mse": 0.5095943054121084
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|1|2185100479314792566": {
+    "avg_loss_per_round": 147.47195739037593,
+    "avg_regret_per_round": 146.34021327043843,
+    "mse": 1.889964278605374
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|2|1815156443544227822": {
+    "avg_loss_per_round": 101.30405684407854,
+    "avg_regret_per_round": 100.07519863036671,
+    "mse": 0.2016721716578566
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|3|6519284589492202819": {
+    "avg_loss_per_round": 277.6899722843228,
+    "avg_regret_per_round": 276.50784227864557,
+    "mse": 5.347313651422103
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|4|8610671942679369694": {
+    "avg_loss_per_round": 101.45185345298296,
+    "avg_regret_per_round": 100.29629934562541,
+    "mse": 0.5631588172118673
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|5|412227660989058667": {
+    "avg_loss_per_round": 125.01216123122005,
+    "avg_regret_per_round": 123.85539516774773,
+    "mse": 1.101144740367392
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|6|1189445681808702100": {
+    "avg_loss_per_round": 122.18393915982897,
+    "avg_regret_per_round": 121.02487539910346,
+    "mse": 1.173208623911472
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|7|2377820301540931310": {
+    "avg_loss_per_round": 169.640488430033,
+    "avg_regret_per_round": 168.4532546927204,
+    "mse": 2.5401255522821145
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|8|6881180963496133684": {
+    "avg_loss_per_round": 101.98446080022457,
+    "avg_regret_per_round": 100.79923581882257,
+    "mse": 0.6759121530448986
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|complete|1.0|9|9048294433930426056": {
+    "avg_loss_per_round": 151.62144558436964,
+    "avg_regret_per_round": 150.45722267342046,
+    "mse": 2.035241066179475
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|0|6367085292746269596": {
+    "avg_loss_per_round": 103.63711833953896,
+    "avg_regret_per_round": 102.50607823837012,
+    "mse": 1.0882648824615495
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|1|6043327436528931203": {
+    "avg_loss_per_round": 105.8148590286355,
+    "avg_regret_per_round": 104.64307046413772,
+    "mse": 1.1662487275526154
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|2|8428092828671048216": {
+    "avg_loss_per_round": 103.58557127793642,
+    "avg_regret_per_round": 102.38709405047798,
+    "mse": 1.0466044102361938
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|3|3406592727767119484": {
+    "avg_loss_per_round": 94.5475511761692,
+    "avg_regret_per_round": 93.36598589231538,
+    "mse": 0.7463464669336
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|4|809572253994517603": {
+    "avg_loss_per_round": 105.76744703075477,
+    "avg_regret_per_round": 104.6149108907363,
+    "mse": 1.0034582947342847
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|5|714817846981172814": {
+    "avg_loss_per_round": 113.52117756248423,
+    "avg_regret_per_round": 112.37519047534293,
+    "mse": 1.2942005280619657
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|6|673094378491744621": {
+    "avg_loss_per_round": 99.11486494862984,
+    "avg_regret_per_round": 97.96301166865732,
+    "mse": 0.7748808842262918
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|7|3144149036526687709": {
+    "avg_loss_per_round": 84.02262969248697,
+    "avg_regret_per_round": 82.83365114206036,
+    "mse": 0.35140356074974755
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|8|4821480988034337711": {
+    "avg_loss_per_round": 82.64636175810055,
+    "avg_regret_per_round": 81.45744689691543,
+    "mse": 0.31637583295663485
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|cycle|1.0|9|4361570288140322621": {
+    "avg_loss_per_round": 101.93599335011453,
+    "avg_regret_per_round": 100.76742399387207,
+    "mse": 0.8293829336384262
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|0|1613047748510673508": {
+    "avg_loss_per_round": 103.83540953358919,
+    "avg_regret_per_round": 102.69100124284323,
+    "mse": 1.0336156802801786
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|1|8565162000236941285": {
+    "avg_loss_per_round": 80.83316093067491,
+    "avg_regret_per_round": 79.67845904195367,
+    "mse": 0.2882510821748535
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|2|2634958445310233221": {
+    "avg_loss_per_round": 133.3035126567435,
+    "avg_regret_per_round": 132.04811238149094,
+    "mse": 1.74433687164124
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|3|2213509580099986455": {
+    "avg_loss_per_round": 100.73318351737184,
+    "avg_regret_per_round": 99.61157729084411,
+    "mse": 0.9048465091637269
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|4|8386890832546557828": {
+    "avg_loss_per_round": 91.96964638363357,
+    "avg_regret_per_round": 90.78106989058429,
+    "mse": 0.607582419162008
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|5|6368405915251038842": {
+    "avg_loss_per_round": 88.75925855542732,
+    "avg_regret_per_round": 87.60681408224663,
+    "mse": 0.4731624223701101
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|6|6555912265717340721": {
+    "avg_loss_per_round": 93.23386638099723,
+    "avg_regret_per_round": 92.03351225495969,
+    "mse": 0.6427825289047038
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|7|5821459432160360747": {
+    "avg_loss_per_round": 104.17535042250772,
+    "avg_regret_per_round": 103.00105981614051,
+    "mse": 0.8900960646672523
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|8|4317791275367828476": {
+    "avg_loss_per_round": 99.97035098819887,
+    "avg_regret_per_round": 98.79935324579083,
+    "mse": 0.9393702658147658
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|1000|36|grid|1.0|9|988914929543037594": {
+    "avg_loss_per_round": 85.93222825785328,
+    "avg_regret_per_round": 84.76502190947303,
+    "mse": 0.40308657105123336
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|0|2769496564713660303": {
+    "avg_loss_per_round": 49.47184974705663,
+    "avg_regret_per_round": 48.29366669013847,
+    "mse": 1.038940615810912
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|1|5601162037695196738": {
+    "avg_loss_per_round": 23.16503885209182,
+    "avg_regret_per_round": 21.990895494592085,
+    "mse": 0.14890300956174235
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|2|4942859703477177739": {
+    "avg_loss_per_round": 44.053285992792894,
+    "avg_regret_per_round": 42.878044682881374,
+    "mse": 0.8498489342676239
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|3|1666258430805513490": {
+    "avg_loss_per_round": 69.79039550199971,
+    "avg_regret_per_round": 68.61292907872209,
+    "mse": 1.4954817810320198
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|4|4364814290288302974": {
+    "avg_loss_per_round": 26.249172295628625,
+    "avg_regret_per_round": 25.07293270016467,
+    "mse": 0.25587618922629984
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|5|5352337683708688656": {
+    "avg_loss_per_round": 86.18890108742737,
+    "avg_regret_per_round": 85.01262555194793,
+    "mse": 1.9677890595625065
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|6|7176838743198628142": {
+    "avg_loss_per_round": 45.098581024758566,
+    "avg_regret_per_round": 43.9223320909425,
+    "mse": 0.7023380595767057
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|7|8855789237510995148": {
+    "avg_loss_per_round": 31.060598441454218,
+    "avg_regret_per_round": 29.884690683502736,
+    "mse": 0.37624818165665147
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|8|3741181160007065184": {
+    "avg_loss_per_round": 23.443690675940918,
+    "avg_regret_per_round": 22.267145813294395,
+    "mse": 0.2814884246194231
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|complete|1.0|9|1276330060509916801": {
+    "avg_loss_per_round": 44.879093436022266,
+    "avg_regret_per_round": 43.703904055798745,
+    "mse": 0.5394673885065603
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|0|701493121860480293": {
+    "avg_loss_per_round": 35.132718522102046,
+    "avg_regret_per_round": 33.9553399574444,
+    "mse": 0.7806842087689957
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|1|823265748890385918": {
+    "avg_loss_per_round": 18.136285102140246,
+    "avg_regret_per_round": 16.961855700891817,
+    "mse": 0.1609933264901785
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|2|3322324639559378383": {
+    "avg_loss_per_round": 13.890772814935653,
+    "avg_regret_per_round": 12.711275531260423,
+    "mse": 0.19703395371611188
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|3|3076458808348107250": {
+    "avg_loss_per_round": 18.209667950307125,
+    "avg_regret_per_round": 17.031605113901243,
+    "mse": 0.36349987538546835
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|4|2408175907346117604": {
+    "avg_loss_per_round": 24.767152149365554,
+    "avg_regret_per_round": 23.592626188205305,
+    "mse": 0.513684713024445
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|5|2780954604396605330": {
+    "avg_loss_per_round": 15.778615323914993,
+    "avg_regret_per_round": 14.601844611008454,
+    "mse": 0.22252161651694558
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|6|5138060574131477134": {
+    "avg_loss_per_round": 27.284108878744732,
+    "avg_regret_per_round": 26.107067669345547,
+    "mse": 0.6027231759465367
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|7|1110829703611372867": {
+    "avg_loss_per_round": 17.61252574021928,
+    "avg_regret_per_round": 16.43426732735011,
+    "mse": 0.2927500901317811
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|8|2901856375476122636": {
+    "avg_loss_per_round": 28.983214977213244,
+    "avg_regret_per_round": 27.80683263926986,
+    "mse": 0.5771739187622368
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|cycle|1.0|9|3299708910030526356": {
+    "avg_loss_per_round": 21.43490432145413,
+    "avg_regret_per_round": 20.256984961235524,
+    "mse": 0.42451220770544673
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|0|3252334192073695550": {
+    "avg_loss_per_round": 32.342825702120614,
+    "avg_regret_per_round": 31.16626444021683,
+    "mse": 0.7081652110832224
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|1|3334423695862637223": {
+    "avg_loss_per_round": 13.476397666933371,
+    "avg_regret_per_round": 12.300472894880688,
+    "mse": 0.1974254183578101
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|2|8419701316764183076": {
+    "avg_loss_per_round": 20.42357033029384,
+    "avg_regret_per_round": 19.24437889845515,
+    "mse": 0.34617274488282973
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|3|4925109987704001321": {
+    "avg_loss_per_round": 40.709947685474326,
+    "avg_regret_per_round": 39.53306779287958,
+    "mse": 0.84030536621365
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|4|8904494283218073188": {
+    "avg_loss_per_round": 21.782605581806894,
+    "avg_regret_per_round": 20.607161430827915,
+    "mse": 0.41283639907961495
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|5|5863819910692132361": {
+    "avg_loss_per_round": 21.302444667117324,
+    "avg_regret_per_round": 20.124711544782055,
+    "mse": 0.391852686983104
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|6|4541952858068698934": {
+    "avg_loss_per_round": 13.153911903661465,
+    "avg_regret_per_round": 11.976076556101013,
+    "mse": 0.15198196984046636
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|7|4456250830560760389": {
+    "avg_loss_per_round": 26.354310756868703,
+    "avg_regret_per_round": 25.175345917884094,
+    "mse": 0.41831745896969136
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|8|1464790231272503880": {
+    "avg_loss_per_round": 24.297297922261315,
+    "avg_regret_per_round": 23.12169695433544,
+    "mse": 0.29658578082259623
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|300000|36|grid|1.0|9|3854239547402184561": {
+    "avg_loss_per_round": 20.448726577184765,
+    "avg_regret_per_round": 19.274463425670348,
+    "mse": 0.3618528216030733
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|0|3044907416180920786": {
+    "avg_loss_per_round": 41.50398348103239,
+    "avg_regret_per_round": 40.331571652245984,
+    "mse": 0.3341824387712901
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|1|4750373271802747740": {
+    "avg_loss_per_round": 36.28487254366174,
+    "avg_regret_per_round": 35.10721815421962,
+    "mse": 0.1718831704251892
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|2|2102304976718706771": {
+    "avg_loss_per_round": 54.00276114895344,
+    "avg_regret_per_round": 52.830513138001564,
+    "mse": 0.7547852096914789
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|3|6036535988704667707": {
+    "avg_loss_per_round": 43.20908786509749,
+    "avg_regret_per_round": 42.03509985911632,
+    "mse": 0.2416793802559027
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|4|6419006392418269109": {
+    "avg_loss_per_round": 69.56406814425601,
+    "avg_regret_per_round": 68.39391210694477,
+    "mse": 1.0791938968114196
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|5|2842657284450171800": {
+    "avg_loss_per_round": 44.30886053802411,
+    "avg_regret_per_round": 43.13085275901093,
+    "mse": 0.2594691535135788
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|6|2788517944151959257": {
+    "avg_loss_per_round": 30.941958091059764,
+    "avg_regret_per_round": 29.769452869104853,
+    "mse": 0.20054016298326316
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|7|6852593914344765798": {
+    "avg_loss_per_round": 37.76743778119907,
+    "avg_regret_per_round": 36.59603765927614,
+    "mse": 0.5383916881131539
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|8|8692063677354795359": {
+    "avg_loss_per_round": 34.4012994028284,
+    "avg_regret_per_round": 33.228802609444266,
+    "mse": 0.307072397267747
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|complete|1.0|9|5199508199752951467": {
+    "avg_loss_per_round": 35.10136342166821,
+    "avg_regret_per_round": 33.91424605701838,
+    "mse": 0.23320040842115872
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|0|1507280753229992960": {
+    "avg_loss_per_round": 25.548813946922863,
+    "avg_regret_per_round": 24.374182544825143,
+    "mse": 0.27924448388864553
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|1|6019630011096710668": {
+    "avg_loss_per_round": 22.25684542761678,
+    "avg_regret_per_round": 21.089152881610325,
+    "mse": 0.11030681030092761
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|2|2824513549429278837": {
+    "avg_loss_per_round": 29.06849267957322,
+    "avg_regret_per_round": 27.88667628324315,
+    "mse": 0.4002808575747657
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|3|5332860516828447557": {
+    "avg_loss_per_round": 32.91207845555711,
+    "avg_regret_per_round": 31.72955128188743,
+    "mse": 0.3367296218919721
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|4|4799321947983123977": {
+    "avg_loss_per_round": 25.402163767206435,
+    "avg_regret_per_round": 24.228184306183525,
+    "mse": 0.2452242976513533
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|5|1902367700122388072": {
+    "avg_loss_per_round": 21.59685454356587,
+    "avg_regret_per_round": 20.425031263889064,
+    "mse": 0.21774943902310032
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|6|764935188007695198": {
+    "avg_loss_per_round": 31.726320232693727,
+    "avg_regret_per_round": 30.543743925714004,
+    "mse": 0.4709865296188505
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|7|4704762577400161868": {
+    "avg_loss_per_round": 27.911202984887932,
+    "avg_regret_per_round": 26.745027262501253,
+    "mse": 0.403575213101376
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|8|329824767850999201": {
+    "avg_loss_per_round": 33.18255753092854,
+    "avg_regret_per_round": 32.00375532834785,
+    "mse": 0.5551890706083771
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|cycle|1.0|9|3284675690270425477": {
+    "avg_loss_per_round": 39.46744136167138,
+    "avg_regret_per_round": 38.29415562314783,
+    "mse": 0.6836219405891302
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|0|1211234021660636853": {
+    "avg_loss_per_round": 30.706178382198786,
+    "avg_regret_per_round": 29.52654798819856,
+    "mse": 0.3459571883169185
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|1|3803765794139098300": {
+    "avg_loss_per_round": 61.723209004727806,
+    "avg_regret_per_round": 60.54420246544265,
+    "mse": 1.3109071853064633
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|2|2863268660213843551": {
+    "avg_loss_per_round": 25.25713749599242,
+    "avg_regret_per_round": 24.07598988393817,
+    "mse": 0.1955094187610686
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|3|3792449609356732102": {
+    "avg_loss_per_round": 38.882252588224475,
+    "avg_regret_per_round": 37.7048257873473,
+    "mse": 0.6003835219107583
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|4|948028602182677837": {
+    "avg_loss_per_round": 25.392321105731774,
+    "avg_regret_per_round": 24.218440944082552,
+    "mse": 0.2905052721054067
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|5|692193140875590742": {
+    "avg_loss_per_round": 32.87239403823083,
+    "avg_regret_per_round": 31.70018420477999,
+    "mse": 0.3315842682852638
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|6|1012660035733696810": {
+    "avg_loss_per_round": 34.325557302387345,
+    "avg_regret_per_round": 33.14188059552159,
+    "mse": 0.4239069041866275
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|7|1753676151688115911": {
+    "avg_loss_per_round": 30.50922662658055,
+    "avg_regret_per_round": 29.3340051977022,
+    "mse": 0.434779640966212
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|8|1093564776245324620": {
+    "avg_loss_per_round": 28.00423744209921,
+    "avg_regret_per_round": 26.823978036728796,
+    "mse": 0.27174801463078174
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|30000|36|grid|1.0|9|4698231745921027388": {
+    "avg_loss_per_round": 45.09192060394149,
+    "avg_regret_per_round": 43.920703262978236,
+    "mse": 0.695458648393716
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|0|3919252764901289116": {
+    "avg_loss_per_round": 106.21498643156121,
+    "avg_regret_per_round": 105.02894030851705,
+    "mse": 1.5832945321846292
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|1|578837348508562930": {
+    "avg_loss_per_round": 74.5790779343857,
+    "avg_regret_per_round": 73.40778431653798,
+    "mse": 0.5445837297173997
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|2|7870120974590624303": {
+    "avg_loss_per_round": 113.07828038345056,
+    "avg_regret_per_round": 111.89110378496729,
+    "mse": 1.816356595237808
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|3|629399527156414562": {
+    "avg_loss_per_round": 92.66329805107495,
+    "avg_regret_per_round": 91.50568682827253,
+    "mse": 1.1858655703645744
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|4|7514033314971531017": {
+    "avg_loss_per_round": 101.90526252436078,
+    "avg_regret_per_round": 100.73484391178144,
+    "mse": 1.4015763139298212
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|5|6573893449869236187": {
+    "avg_loss_per_round": 77.85951621660296,
+    "avg_regret_per_round": 76.71455643262016,
+    "mse": 0.6874539832484129
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|6|5991383332187816950": {
+    "avg_loss_per_round": 194.18373081180974,
+    "avg_regret_per_round": 193.01964367781468,
+    "mse": 3.913643448827923
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|7|7765780179481676484": {
+    "avg_loss_per_round": 186.0171559356275,
+    "avg_regret_per_round": 184.828914303468,
+    "mse": 3.7543225667154063
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|8|5252017523922988930": {
+    "avg_loss_per_round": 64.87229254975132,
+    "avg_regret_per_round": 63.70989346874894,
+    "mse": 0.23616272570172908
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|complete|1.0|9|6055418371295744797": {
+    "avg_loss_per_round": 64.95342914690171,
+    "avg_regret_per_round": 63.76363642819779,
+    "mse": 0.163237462639433
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|0|7961990620600354843": {
+    "avg_loss_per_round": 82.4887697425679,
+    "avg_regret_per_round": 81.33155674238259,
+    "mse": 1.2310858355705168
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|1|2728738756459916223": {
+    "avg_loss_per_round": 68.03101725073269,
+    "avg_regret_per_round": 66.86969998548842,
+    "mse": 0.7985927575359938
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|2|851574211568228516": {
+    "avg_loss_per_round": 58.19135709845897,
+    "avg_regret_per_round": 57.020711730957714,
+    "mse": 0.5120499281334537
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|3|5727723077569005557": {
+    "avg_loss_per_round": 54.069690141139276,
+    "avg_regret_per_round": 52.90654970683386,
+    "mse": 0.3685947234638047
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|4|2504069679685137891": {
+    "avg_loss_per_round": 68.65434997807408,
+    "avg_regret_per_round": 67.49770066786635,
+    "mse": 0.8187871227360819
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|5|8237223745220913925": {
+    "avg_loss_per_round": 59.827952416284035,
+    "avg_regret_per_round": 58.67461316978563,
+    "mse": 0.5585945322360284
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|6|655657628267148820": {
+    "avg_loss_per_round": 65.59819897126324,
+    "avg_regret_per_round": 64.43148242842051,
+    "mse": 0.7373763517702867
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|7|2417035327330668242": {
+    "avg_loss_per_round": 63.55503242444679,
+    "avg_regret_per_round": 62.37569353497615,
+    "mse": 0.626509012288624
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|8|2307028969568747886": {
+    "avg_loss_per_round": 70.00312309059422,
+    "avg_regret_per_round": 68.83630139697831,
+    "mse": 0.8757963513613504
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|cycle|1.0|9|7955987781828522105": {
+    "avg_loss_per_round": 61.97433873181293,
+    "avg_regret_per_round": 60.76681627982472,
+    "mse": 0.5999581857441896
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|0|7836214984562885613": {
+    "avg_loss_per_round": 90.46755839935142,
+    "avg_regret_per_round": 89.27819158271011,
+    "mse": 1.3412729764131757
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|1|8024158395717679059": {
+    "avg_loss_per_round": 68.1550602782711,
+    "avg_regret_per_round": 67.00523967262288,
+    "mse": 0.7778570643472309
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|2|145281516959315239": {
+    "avg_loss_per_round": 54.3823361155911,
+    "avg_regret_per_round": 53.201587255682895,
+    "mse": 0.35403698627524943
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|3|475628561943917261": {
+    "avg_loss_per_round": 108.50616185764295,
+    "avg_regret_per_round": 107.36739341081507,
+    "mse": 1.8890034424451447
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|4|321991359828068958": {
+    "avg_loss_per_round": 122.57958761192562,
+    "avg_regret_per_round": 121.40124721442626,
+    "mse": 2.223905971199236
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|5|6004925961456530413": {
+    "avg_loss_per_round": 60.98876476858535,
+    "avg_regret_per_round": 59.799750592211126,
+    "mse": 0.5195813081732091
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|6|5543628124494512095": {
+    "avg_loss_per_round": 101.84272051106042,
+    "avg_regret_per_round": 100.63932686729596,
+    "mse": 1.7085664562315934
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|7|62116950922634364": {
+    "avg_loss_per_round": 71.85978774232372,
+    "avg_regret_per_round": 70.65942738891005,
+    "mse": 0.7985652300968755
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|8|1133574506553866064": {
+    "avg_loss_per_round": 55.97429039406721,
+    "avg_regret_per_round": 54.799364571012525,
+    "mse": 0.4041456333820763
+  },
+  "impact_topology|PTF-PBDOO-fixed-block-optimized-eta-cor1|0|3000|36|grid|1.0|9|6444793207392775222": {
+    "avg_loss_per_round": 59.386303658172274,
+    "avg_regret_per_round": 58.211582857270415,
+    "mse": 0.5170144592153063
+  }
+}

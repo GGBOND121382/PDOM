@@ -1,0 +1,12 @@
+{
+  "epsilon": {
+    "commit": "3d701e9cd77739c7f9f055a3175e2e3d0f9f72c0",
+    "directory": "replay_convex_vanilla_block_eps",
+    "kind": "remote"
+  },
+  "topology": {
+    "commit": "3d701e9cd77739c7f9f055a3175e2e3d0f9f72c0",
+    "directory": "replay_convex_vanilla_block_topology",
+    "kind": "remote"
+  }
+}

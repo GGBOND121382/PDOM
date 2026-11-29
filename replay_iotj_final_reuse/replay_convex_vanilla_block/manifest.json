@@ -1,0 +1,25 @@
+{
+  "algorithm": "PTF-PBDOO-fixed-block-optimized-eta-cor1",
+  "base": "a1fd62e6e024ea5fff9a9897c4672823d467c96b",
+  "candidate": "C",
+  "numpy": "2.3.5",
+  "pin": "ec4fd3560c6bcc28e919f862547575aaf48a6c5b",
+  "python": "3.13.14 (main, Jun 23 2026, 15:18:27) [Clang 22.1.3 ]",
+  "reuse_count": 54,
+  "runner_sha256": "49a880a27a1f98edffc6f92e5543234d6733cd811a248315e881abecc14f597c",
+  "sources": {
+    "sources/epsilon/archive_reproduction.csv": "254235e3f41d98fdc4c72f7e0b944ac7a1993020ef0ba804cf61c9e59342bdd7",
+    "sources/epsilon/checkpoint.json": "84ebcc83ba6f9b293d4eab8668f5e5e4c93ed63c2ede33c9b1365309efd6e848",
+    "sources/epsilon/manifest.json": "97ae88ab34c48ae4805b735f5290c77e08fd517286c8f4002377eae75c2e1176",
+    "sources/epsilon/parameter_validation.csv": "b543de3441718af87e8abc3395133668e74df356def93b14559232d1b84572d7",
+    "sources/epsilon/runs.csv": "110ac86993f62c52c2497afdd7807b6bd1ec21bad5c4d528538e5b7e6ef23dee",
+    "sources/provenance.json": "2563191e063afb3cd3af6693e5d52dc41f08ab8513805d50a8781935163e7346",
+    "sources/topology/archive_reproduction.csv": "2e193cfbfe64e6f95306213cebcaf28f1441f528b4a3bce408097ef201a6e1a0",
+    "sources/topology/checkpoint.json": "a2dc7e1c302dcaeb784a71976d04e2aee1dd36631ccdfcc5169bb08a92edf0f4",
+    "sources/topology/manifest.json": "a9e27e24a846336a1f0dfaec8adda460b6b5321a23a439632ae88854666ea388",
+    "sources/topology/parameter_validation.csv": "3217869b90f4b6b43beb9e0d65a9f8c6f7caf87e181473e4814f6d2b40117f65",
+    "sources/topology/runs.csv": "5233b253bf5356f72149cd6c2d7145899b6a9bfa2e3951d0d3e6428aa77a7eb3"
+  },
+  "target_sha256": "b27e2cbbd6bce8cc4c836eeec698e2aa69e50880f64169739e53a5a3987321d0",
+  "version": "iotj-final-replay-reuse-v1"
+}

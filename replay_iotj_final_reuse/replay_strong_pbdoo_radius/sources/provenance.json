@@ -1,0 +1,12 @@
+{
+  "epsilon": {
+    "commit": "2a75ff5ffd5ff45eb9998dd2a2de4bdf40deb4bd",
+    "directory": "replay_strong_pbdoo_radius_eps",
+    "kind": "remote"
+  },
+  "topology": {
+    "commit": "2a75ff5ffd5ff45eb9998dd2a2de4bdf40deb4bd",
+    "directory": "replay_strong_pbdoo_radius_topology",
+    "kind": "remote"
+  }
+}
