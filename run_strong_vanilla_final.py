@@ -151,20 +151,25 @@ def records(tasks,done):
     return [dict(**{f:r[f] for f in FIELDS},multiplier=c,**done[k]) for k,(r,c) in sorted(tasks.items())]
 
 def summary(out,allrows,rs,done,candidates):
-    ours={identity(dict(r,algorithm=TARGET)):float(r['avg_regret_per_round'])/int(r['num_nodes'])
+    # Seeds differ across algorithms; compare equal run-index subsets, not paired RNGs.
+    def refkey(r): return (r['experiment'],*config(r),int(r['run']))
+    ours={refkey(r):float(r['avg_regret_per_round'])/int(r['num_nodes'])
           for rr in allrows.values() for r in rr if r['algorithm']==OURS}
+    require(len(ours)==420,'Bad proposed-method coverage')
+    full=defaultdict(list)
+    for k,v in ours.items(): full[k[:-1]].append(v)
     by=defaultdict(list)
     for r in rs:
         n=int(r['num_nodes'])
         for c in candidates:
             v=float(r['avg_regret_per_round'])/n if c==.75 else float(done[key(r,c)]['normalized_regret'])
-            by[(c,*config(r))].append((v,ours[identity(r)]))
+            by[(c,*config(r))].append((v,ours[refkey(r)]))
     cells=[]
     for (c,T,n,top,eps),pairs in sorted(by.items()):
         a,b=zip(*pairs);m=statistics.mean(a);o=statistics.mean(b)
         cells.append(dict(multiplier=c,T=T,num_nodes=n,topology=top,epsilon=eps,num_runs=len(a),
-            normalized_regret_mean=m,normalized_regret_sd=statistics.stdev(a),ours_matched_mean=o,
-            ours_matched_sd=statistics.stdev(b),ours_win=int(o<m),ours_reduction=1-o/m if m>0 else ''))
+            normalized_regret_mean=m,normalized_regret_sd=statistics.stdev(a),ours_run_index_mean=o,
+            ours_run_index_sd=statistics.stdev(b),ours_full10_mean=statistics.mean(full[('impact_epsilon_and_T' if n==9 else 'impact_topology',T,n,top,eps)]),ours_win=int(o<m),ours_reduction=1-o/m if m>0 else ''))
     write(out/'summary.csv',cells)
     trends=[]
     for c in candidates:
@@ -247,7 +252,7 @@ def main():
         k=key(r,r['multiplier']);check(r,dt[k][0],dp[k])
         require(all(close(r[m],dc[k][m]) for m in (*METRICS,'normalized_regret')),'Diagnostic CSV/checkpoint mismatch')
     audit_rows=read(d/'archive_reproduction.csv')
-    require(len(audit_rows)==3 and all(r['passed']=='True' and close(r['archived_regret'],r['reproduced_regret']) for r in audit_rows),'Reproduction audit failed')
+    require(len(audit_rows)==3 and all(r['passed']=='True' and math.isclose(float(r['archived_regret']),float(r['reproduced_regret']),rel_tol=1e-8,abs_tol=1e-8) for r in audit_rows),'Reproduction audit failed')
     tasks={key(r,c):(r,c) for r in target}
     ps={k:params(X,y,r,c) for k,(r,c) in tasks.items()}
     reused={k:v for k,v in dc.items() if k in tasks}
