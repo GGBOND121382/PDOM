@@ -1,0 +1,3 @@
+multiplier,epsilon_order_correct,epsilon_order_total,epsilon_max_inversion,topology_order_correct,topology_order_total,ours_wins,settings,ours_long_wins,long_settings,ours_long_min_reduction,ours_long_mean_reduction
+0.75,6,7,0.23496422820881047,7,7,41,42,18,18,0.4984007694492867,0.7983330524565241
+1.25,7,7,0.0,7,7,41,42,18,18,0.5844380054635268,0.7843217271585307
